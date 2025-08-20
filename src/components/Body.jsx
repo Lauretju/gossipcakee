@@ -26,30 +26,31 @@ export default function Body() {
       price: 1400,
       imgSrc: "/img/oreos.jpg",
     },
-    {
+        {
       id: 4,
-      name: "Muffin con chips de chocolate",
-      image: "chispas",
-      description: "Muffin de vainilla con el toque justo de chips de chocolate.",
+      name: "2 Muffins de Vainilla",
+      image: "cupcakes",
+      description: "2 Muffins ligeros y aromáticos con sabor a vainilla, ideal para acompañar con café o té.",
       price: 1100,
-      imgSrc: "/img/chispas.avif",
+      imgSrc: "/img/vmuf.avif",
     },
     {
       id: 5,
-      name: "Muffin de Chocolate",
-      image: "muffin",
-      description: "Muffin esponjoso y suave, con rico sabor a chocolate y un toque dulce perfecto para cualquier momento del día.",
+      name: "2 Muffins con chips",
+      image: "chispas",
+      description: "2 Muffins de vainilla con el toque justo de chips de chocolate.",
       price: 1200,
-      imgSrc: "/img/cho.jpg",
+      imgSrc: "/img/chispas.avif",
     },
     {
       id: 6,
-      name: "Muffin Vainilla",
-      image: "cupcakes",
-      description: "Muffin ligero y aromático con sabor a vainilla, ideal para acompañar con café o té.",
-      price: 1000,
-      imgSrc: "/img/vmuf.avif",
+      name: "2 Muffins de Chocolate",
+      image: "muffin",
+      description: "Muffin esponjoso y suave, con chispas de chocolate y un toque dulce perfecto para cualquier momento del día.",
+      price: 1300,
+      imgSrc: "/img/cho.jpg",
     },
+
   ];
 
   const [cart, setCart] = useState({});
@@ -575,22 +576,7 @@ export default function Body() {
                     fontSize: "1rem",
                   }}
                 >
-                  <p style={{ marginBottom: "1rem" }}>
-                    <strong style={{ color: "#e91e63" }}>
-                      Alias para transferir: gossip.cake
-                    </strong>
-                    <img
-                      src="/img/copiar.png"
-                      alt="Copiar"
-                      style={{
-                        width: "20px",
-                        height: "20px",
-                        cursor: "pointer",
-                        marginLeft: "0.5rem",
-                      }}
-                      onClick={copiarAlias}
-                    />
-                  </p>
+
                   <p style={{ marginBottom: "1rem", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <strong style={{ color: "#e91e63", marginRight: "0.5rem" }}>
                       Alias para transferir: gossip.cake

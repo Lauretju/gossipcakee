@@ -13,7 +13,7 @@ export default function Header() {
         borderRadius: "5px",
         margin: "0", // Eliminar márgenes
       }}>
-        ¡10% de descuento pagando en efectivo! Aprovecha la promo y no te quede sin!.
+        ¡10% de descuento pagando en efectivo! Aprovecha la promo y no te quede sin!
       </div> 
 
       <header className="header bg-light" style={{ padding: '1rem 0', width: '100%', overflow: 'hidden' }}>
